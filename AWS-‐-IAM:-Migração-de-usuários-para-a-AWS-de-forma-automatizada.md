@@ -24,3 +24,6 @@ Pricipais aprendizados: uso do CloudShell; uso do IAM para gerenciamento de usu�
 - Desenho da solução  
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/911ca6f6-e97c-4f64-87c6-e8f76f00a7ba)
 
+- Código utilizado na prática:
+[aws-mod2](https://github.com/ricoy/cloud-portifolio/tree/main/aws-mod2)
+
