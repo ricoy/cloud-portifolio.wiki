@@ -12,6 +12,9 @@ A automatização ocorreu através da criação de um script que utilizou a api 
 
 ## Overview da solução
 
+- Desenho da solução  
+![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/911ca6f6-e97c-4f64-87c6-e8f76f00a7ba)
+
 - Script de importação de usuários
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/754b1128-d909-4e0f-a20c-e8415a5700c8)
 
@@ -20,9 +23,6 @@ A automatização ocorreu através da criação de um script que utilizou a api 
 
 - Usuários criados no console da AWS
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/b5ab4a89-187b-472c-ab2b-de5400de2156)
-
-- Desenho da solução  
-![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/911ca6f6-e97c-4f64-87c6-e8f76f00a7ba)
 
 ## Pricipais aprendizados
 - Utilização do CloudShell como interface shell dentro da AWS; 
