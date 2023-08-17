@@ -4,7 +4,7 @@
 
 ## Descrição do projeto:
 
-Nesse projeto, atuei realizando a migração de usuários de forma automatizada através de um arquivo CSV simulando uma situação real. Para isso, foi utilizado o AWS CLI e o IAM (Identity and Access Management) da AWS para o gerenciamento de recursos.
+Nesse projeto, atuei realizando a migração de usuários de forma automatizada através de um arquivo CSV simulando uma situação real normalmente vivenciada em workloads de migração de ambientes on premises para cloud no mundo corporativo. Para isso, foi utilizado o AWS CLI e o IAM (Identity and Access Management) da AWS para o gerenciamento de recursos.
 
 Para os usuários migrados foi atribuído uma política para garantir a configuração do MFA - Autenticação por múltiplos fatores (Multi-factor Authentication) em suas contas como boa  prática de segurança.
 
