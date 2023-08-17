@@ -4,13 +4,13 @@
 
 ## Descrição do projeto:
 
-Nesse projeto, atuei realizando a migração de usuários de forma automatizada utilizando o AWS CLI e simulei o gerenciamento de recursos do IAM (Identity and Access Management) da AWS.
+Nesse projeto, atuei realizando a migração de usuários de forma automatizada através de um arquivo CSV simulando uma situação real. Para isso, foi utilizado o AWS CLI e o IAM (Identity and Access Management) da AWS para o gerenciamento de recursos.
 
-Para os usuários migrados foi atribuído uma política para garantir a configuração do MFA - Autenticação por múltiplos fatores (Multi-factor Authentication) em suas contas, pois esta é uma melhor prática de segurança.
+Para os usuários migrados foi atribuído uma política para garantir a configuração do MFA - Autenticação por múltiplos fatores (Multi-factor Authentication) em suas contas como boa  prática de segurança.
 
-A automatização ocorreu através da criação de um script bash que utilizou a api do iam para criar os usuários e credenciais de acesso e atribuir um grupo a partir da importação de um arquivo csv.
+A automatização ocorreu através da criação de um script que utilizou a api do IAM para criar os usuários e credenciais de acesso e atribuir um grupo conforme os valores definidos nas colunas correspondentes no arquivo csv.
 
-Pricipais aprendizados: uso do CloudShell; uso do IAM para gerenciamento de usuários, criação de credenciais de acesso ao console e acesso programático, gestão permissões através de grupos e policies via console e CLI. 
+Pricipais aprendizados: uso do CloudShell; uso do IAM para gerenciamento de usuários, criação de credenciais de acesso do console e de acesso programático, gestão permissões de grupos e policies via console e CLI. 
 
 - Script de importação de usuários
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/754b1128-d909-4e0f-a20c-e8415a5700c8)
