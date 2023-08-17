@@ -10,11 +10,6 @@ Para os usuários migrados foi atribuído uma política para garantir a configur
 
 A automatização ocorreu através da criação de um script que utilizou a api do IAM para criar os usuários e credenciais de acesso e atribuir um grupo conforme os valores definidos nas colunas correspondentes no arquivo csv.
 
-## Pricipais aprendizados
-- Utilização do CloudShell como interface shell dentro da AWS; 
-- Utilização do IAM para gerenciamento de usuários, criação de credenciais de acesso do console e de acesso programático, gestão permissões de grupos e policies via console e CLI. 
-- Boas práticas de segurança com a definição de política de senha segura para as contas de usuários e atribuição de policy em grupos para garantir a configuração de MFA.
-
 ## Overview da solução
 
 - Script de importação de usuários
@@ -28,6 +23,11 @@ A automatização ocorreu através da criação de um script que utilizou a api 
 
 - Desenho da solução  
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/911ca6f6-e97c-4f64-87c6-e8f76f00a7ba)
+
+## Pricipais aprendizados
+- Utilização do CloudShell como interface shell dentro da AWS; 
+- Utilização do IAM para gerenciamento de usuários, criação de credenciais de acesso do console e de acesso programático, gestão permissões de grupos e policies via console e CLI. 
+- Boas práticas de segurança com a definição de política de senha segura para as contas de usuários e atribuição de policy em grupos para garantir a configuração de MFA.
 
 ## Código utilizado na prática
 - [aws-mod2](https://github.com/ricoy/cloud-portifolio/tree/main/aws-mod2)
