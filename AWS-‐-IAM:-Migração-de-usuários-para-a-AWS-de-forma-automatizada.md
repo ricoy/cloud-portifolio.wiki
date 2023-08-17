@@ -2,7 +2,7 @@
 
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/c4c88975-7ba1-4b00-8001-4476608d38a6)
 
-## Descrição do projeto:
+## Descrição do projeto
 
 Nesse projeto, atuei realizando a migração de usuários de forma automatizada através de um arquivo CSV simulando uma situação real normalmente vivenciada em workloads de migração de ambientes on premises para cloud no mundo corporativo. Para isso, foi utilizado o AWS CLI e o IAM (Identity and Access Management) da AWS para o gerenciamento de recursos.
 
@@ -29,6 +29,6 @@ A automatização ocorreu através da criação de um script que utilizou a api 
 - Desenho da solução  
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/911ca6f6-e97c-4f64-87c6-e8f76f00a7ba)
 
-- Código utilizado na prática:
-[aws-mod2](https://github.com/ricoy/cloud-portifolio/tree/main/aws-mod2)
+## Código utilizado na prática
+- [aws-mod2](https://github.com/ricoy/cloud-portifolio/tree/main/aws-mod2)
 
