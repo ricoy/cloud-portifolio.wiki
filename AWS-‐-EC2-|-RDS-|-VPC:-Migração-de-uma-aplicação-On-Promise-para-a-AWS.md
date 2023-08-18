@@ -26,7 +26,7 @@ Nesse projeto, atuei realizando a criação da infraestrutura de rede para a apl
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/a5794067-3b64-4a5b-b08e-c3a23e5dd8ce)
 
 ## Pricipais aprendizados
-- Estruturação e organização de um workload de migração do On Premise para a AWS em etapas;
+- Estruturação e organização de um workload de migração do On Premise para a AWS em etapas como: Planejamento (sizing, pré-requisitos, nomenclatura dos recursos), Execução (provisionamento dos recursos, melhores práticas), Go-live (teste de validação - Dry-run, migração final - Cutover) e Pós Go-live (garantir o funcionamento da aplicação e acesso dos usuários);
 - Criação de uma estrutura de rede utilizando VPC, Subnets públicas e privadas, Internet Gateway, Route Table e Security Groups;
 - Criação e configuração de um banco de dados no RDS;
 - Restauração de um dump no RDS;
