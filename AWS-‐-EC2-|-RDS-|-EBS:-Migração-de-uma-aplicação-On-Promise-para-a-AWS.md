@@ -1,4 +1,4 @@
-# Migração de uma aplicação python e importação de uma base de dados RDS na AWS
+# Migração de uma aplicação Python e importação de uma base de dados RDS na AWS
 
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/af2ec178-26d7-4748-9c0e-e879090c3112)
 
