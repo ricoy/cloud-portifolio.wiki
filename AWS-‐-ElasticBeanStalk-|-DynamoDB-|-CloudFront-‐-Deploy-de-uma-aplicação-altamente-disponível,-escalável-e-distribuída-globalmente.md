@@ -62,3 +62,6 @@ Na solução foi utilizado o ElasticBeanStalk para facilitar a implantação do 
 - Configuração do CloudFront para otimização da entrega de conteúdo globalmente;
 - Proteção de uma distribuição CloudFront com o WAF - Web Application Firewall;
 - Disponibilização de uma aplicação na internet utilizando HTTPS.
+
+## Passos seguidos na prática
+- [aws-mod4](https://github.com/ricoy/cloud-portifolio/tree/main/aws-mod4)
