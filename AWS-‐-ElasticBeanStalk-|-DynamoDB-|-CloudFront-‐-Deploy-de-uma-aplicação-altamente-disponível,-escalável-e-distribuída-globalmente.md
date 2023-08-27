@@ -52,7 +52,7 @@ Na solução foi utilizado o ElasticBeanStalk para facilitar a implantação do 
 
 ## Pricipais aprendizados  
 
-- Criação e configuração de um ambiente web com escalável e com alta disponibilidade através do ElasticBeanStalk;
+- Criação e configuração de um ambiente web com alta escalabilidade e disponibilidade através do ElasticBeanStalk;
 - Criação de tabelas no DynamoDB;
 - Criação e configuração de roles;
 - Identificação de erros de configuração através dos logs da aplicação na console do ElasticBeanStalk;
