@@ -4,7 +4,7 @@
 
 ## Descrição do projeto
 
-Nesse projeto, atuei realizando a criação da infraestrutura de rede para a aplicação na AWS (VPC, Subnet pública para a aplicação e privada para o banco de dados, tabela de rotas e Internet Gateway), a configuração de uma instância EC2 com a aplicação Python realizando a instalação de pacotes Linux e do Pip necessários para o funcionamento. Além disso, realizei a importação de um dump da base de dados da aplicação no RDS MySQL. Esse processo simula um workload de migração de aplicações em ambientes On Promisse para a AWS.
+Neste projeto, atuei realizando a criação da infraestrutura de rede para a aplicação na AWS (VPC, Subnet pública para a aplicação e privada para o banco de dados, tabela de rotas e Internet Gateway), a configuração de uma instância EC2 com a aplicação Python realizando a instalação de pacotes Linux e do Pip necessários para o funcionamento. Além disso, realizei a importação de um dump da base de dados da aplicação no RDS MySQL. Esse processo simula um workload de migração de aplicações em ambientes On Promisse para a AWS.
 
 ## Overview da solução
 - Desenho da solução  
