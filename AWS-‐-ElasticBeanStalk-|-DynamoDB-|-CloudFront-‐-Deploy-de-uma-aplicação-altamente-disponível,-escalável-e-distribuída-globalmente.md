@@ -5,7 +5,7 @@ Neste projeto, atuei implantando uma aplicação projetada para suportar alta de
 
 Como cenário didático foi utilizada uma aplicação de exemplo que simula um site de uma conferência - The Cloud Bootcamp Conference, capaz de receber participantes do mundo inteiro e com expectativa de público de mais de 10.000 pessoas com público presencial e online. A ideia desse evento é realizar o sorteio de vouchers de certificações AWS e por isso precisa cadastrar o e-mail dos participantes.
 
-Na solução foi utilizado o ElasticBeanStalk para facilitar a implantação do ambiente com suporte para alta disponibilidade e escalonamento automático através do Auto Scaling, o DynamoDB que é um banco de dados NoSQL capaz de suportar uma grande capacidade de transações e com baixíssima latência para o armazenamento de dados e o CloudFront para possibilitar a distribuição do site com baixa latência globalmente.
+Na solução foi utilizado o ElasticBeanStalk para facilitar a implantação do ambiente com suporte para alta disponibilidade e escalonamento automático através do Auto Scaling, o DynamoDB que é um banco de dados NoSQL capaz de suportar uma grande capacidade de transações e com baixíssima latência para o armazenamento de dados e o CloudFront para possibilitar a distribuição global do site com baixa latência.
 
 ## Overview da solução  
 - Arquitetura da solução  
