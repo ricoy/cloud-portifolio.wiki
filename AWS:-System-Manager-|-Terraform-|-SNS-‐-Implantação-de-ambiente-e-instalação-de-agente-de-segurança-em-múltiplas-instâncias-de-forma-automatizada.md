@@ -37,4 +37,4 @@ Neste projeto utilizei o Terraform para provisionar as instâncias EC2 dentro de
 - Integração do System Manager com o SNS para notificação dos eventos de andamento da execução da instalação de software nas instâncias
 
 ## Passos seguidos na prática
-[aws-mod4](https://github.com/ricoy/cloud-portifolio/tree/main/aws-mod5)
+[aws-mod5](https://github.com/ricoy/cloud-portifolio/tree/main/aws-mod5)
