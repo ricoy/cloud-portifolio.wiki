@@ -1,10 +1,10 @@
 # Migração de uma aplicação Python e importação de uma base de dados RDS na AWS
 
-![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/af2ec178-26d7-4748-9c0e-e879090c3112)
-
 ## Descrição do projeto
 
 Neste projeto, atuei realizando a criação da infraestrutura de rede para a aplicação na AWS (VPC, Subnet pública para a aplicação e privada para o banco de dados, tabela de rotas e Internet Gateway), a configuração de uma instância EC2 com a aplicação Python realizando a instalação de pacotes Linux e do Pip necessários para o funcionamento. Além disso, realizei a importação de um dump da base de dados da aplicação no RDS MySQL. Esse processo simula um workload de migração de aplicações em ambientes On Promisse para a AWS.
+
+![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/af2ec178-26d7-4748-9c0e-e879090c3112)
 
 ## Overview da solução
 - Desenho da solução  
