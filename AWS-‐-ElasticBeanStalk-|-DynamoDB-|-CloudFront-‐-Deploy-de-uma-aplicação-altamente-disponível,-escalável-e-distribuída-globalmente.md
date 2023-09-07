@@ -1,7 +1,8 @@
 ## Descrição do projeto 
-![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/3ba6fc99-b3b6-4650-8c86-d6b4a092de69)
  
 Neste projeto, atuei implantando uma aplicação projetada para suportar alta demanda de usuários com um grande volume de acessos simultâneos. 
+
+![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/3ba6fc99-b3b6-4650-8c86-d6b4a092de69)
 
 Como cenário didático foi utilizada uma aplicação de exemplo que simula um site de uma conferência - The Cloud Bootcamp Conference, capaz de receber participantes do mundo inteiro e com expectativa de público de mais de 10.000 pessoas com público presencial e online. A ideia desse evento é realizar o sorteio de vouchers de certificações AWS e por isso precisa cadastrar o e-mail dos participantes.
 
