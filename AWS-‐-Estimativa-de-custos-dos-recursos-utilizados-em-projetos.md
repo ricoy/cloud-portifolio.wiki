@@ -1,6 +1,9 @@
 ## Descrição do projeto  
 Neste projeto utilizei a [Calculadora da AWS](https://calculator.aws/) para realizar a estimativa de orçamento de um projeto fictício de migração do SAP de um ambiente On Promise para a AWS criando uma apresentação visual para ser demonstrada para os executivos da empresa.
 
+![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/98ced4d8-fba5-4247-87f6-aefb75fcb637)
+
+
 ## Overview da solução  
 - Infraestrutura do SAP que será migrada para AWS  
 
