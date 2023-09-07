@@ -1,10 +1,10 @@
 # Migração de usuários de forma automatizada e gerenciamento dos recursos do IAM (Identity and Access Management) da AWS
 
-![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/c4c88975-7ba1-4b00-8001-4476608d38a6)
-
 ## Descrição do projeto
 
 Nesse projeto, atuei realizando a migração de usuários de forma automatizada através de um arquivo CSV simulando uma situação muito comum em workloads reais de migração de ambientes On Premises para Cloud no mundo corporativo. Para isso, foi utilizado o AWS CLI e o IAM (Identity and Access Management) da AWS para o gerenciamento de recursos.
+
+![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/c4c88975-7ba1-4b00-8001-4476608d38a6)
 
 Para os usuários migrados foi atribuído uma política para garantir a configuração do MFA - Autenticação por múltiplos fatores (Multi-factor Authentication) em suas contas como boa  prática de segurança.
 
