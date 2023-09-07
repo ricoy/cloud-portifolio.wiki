@@ -1,7 +1,8 @@
 ## Descrição do projeto
-![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/570ea672-64ff-4232-8f8c-a2beeec31210)
 
 Neste projeto utilizei o Terraform para provisionar as instâncias EC2 dentro de uma VPC e realizei a configuração do System Manager integrado com o SNS para realizar a instalação de um agente de segurança em todas elas e notificar os eventos de instalação por e-mail.
+
+![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/570ea672-64ff-4232-8f8c-a2beeec31210)
 
 ## Overview da solução
 - Arquitetura da solução  
