@@ -5,7 +5,7 @@ Neste projeto utilizei a [Calculadora da AWS](https://calculator.aws/) para real
 
 
 ## Overview da solução  
-- Infraestrutura do SAP que será migrada para AWS  
+- Infraestrutura do SAP considerada na estimativa de recursos da AWS
 
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/68bb85c1-c593-4dc0-b5d3-bafd5985915a)
 
