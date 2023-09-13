@@ -1,5 +1,7 @@
 # Portifólio de projetos cloud
 
+## AWS
+- [AWS ‐ Implantação de um sistema e‐commerce utilizando o Terraform e Ansible](./AWS-‐-Implantação-de-um-sistema-e‐commerce-utilizando-o-Terraform-e-Ansible)
 - [AWS - Estimativa de custos dos recursos utilizados em projetos](./AWS-‐-Estimativa-de-custos-dos-recursos-utilizados-em-projetos)
 - [AWS - System Manager | Terraform | SNS ‐ Implantação de ambiente e instalação de agente de segurança em múltiplas instâncias de forma automatizada](./AWS-‐-System-Manager-%7C-Terraform-%7C-SNS-‐-Implantação-de-ambiente-e-instalação-de-agente-de-segurança-em-múltiplas-instâncias-de-forma-automatizada)
 - [AWS ‐ ElasticBeanStalk | DynamoDB | CloudFront ‐ Deploy de uma aplicação altamente disponível, escalável e distribuída globalmente](./AWS-‐-ElasticBeanStalk-%7C-DynamoDB-%7C-CloudFront-‐-Deploy-de-uma-aplicação-altamente-disponível,-escalável-e-distribuída-globalmente)
