@@ -1,5 +1,8 @@
 # Portifólio de projetos cloud
 
+## DevOps
+- [DevOps ‐ Git | GitHub: PoC de criação e gestão de repositórios local e remoto](./DevOps-‐-Git-%7C-GitHub:-PoC-de-criação-e-gestão-de-repositórios-local-e-remoto)
+
 ## AWS
 - [AWS ‐ Implantação de um sistema e‐commerce utilizando o Terraform e Ansible](./AWS-‐-Implantação-de-um-sistema-e‐commerce-utilizando-o-Terraform-e-Ansible)
 - [AWS - Estimativa de custos dos recursos utilizados em projetos](./AWS-‐-Estimativa-de-custos-dos-recursos-utilizados-em-projetos)
