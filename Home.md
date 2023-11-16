@@ -1,7 +1,7 @@
 # Portifólio de projetos cloud
 
 ## DevOps
-- [Google Kubernetes Engine (GKE) | Google Container Registry (GCR) ‐ Setup de uma arquitetura de microsserviços na Google Cloud](./DevOps-‐-Google-Kubernetes-Engine-(GKE)-%7C-Google-Container-Registry-(GCR)-‐-Setup-de-uma-arquitetura-de-microsserviços-na-Google-Cloud)
+- [DevOps - Google Kubernetes Engine (GKE) | Google Container Registry (GCR) ‐ Setup de uma arquitetura de microsserviços na Google Cloud](./DevOps-‐-Google-Kubernetes-Engine-(GKE)-%7C-Google-Container-Registry-(GCR)-‐-Setup-de-uma-arquitetura-de-microsserviços-na-Google-Cloud)
 - [DevOps ‐ Docker | Docker Swarm | AWS Application Load Balancer, EC2 e ECR ‐ Migração de um cluster Docker Swarm para a AWS](./DevOps-‐-Docker-%7C-Docker-Swarm-%7C-AWS-Application-Load-Balancer,-EC2-e-ECR-‐-Migração-de-um-cluster-Docker-Swarm-para-a-AWS)
 - [DevOps ‐ Git | GitHub: PoC de criação e gestão de repositórios local e remoto](./DevOps-‐-Git-%7C-GitHub:-PoC-de-criação-e-gestão-de-repositórios-local-e-remoto)
 
