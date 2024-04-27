@@ -1,5 +1,8 @@
 # Portifólio de projetos cloud
 
+## AZURE
+- [Azure - AKS | ACR | Virtual Machine | Cloud Shell ‐ Implantação de uma aplicação em um cluster AKS](./AZURE-‐-AKS-%7C-ACR-%7C-Virtual-Machine-%7C-Cloud-Shell-‐-Implantação-de-uma-aplicação-em-um-cluster-AKS)
+
 ## DevOps
 - [DevOps - Google Kubernetes Engine (GKE) | Google Container Registry (GCR) ‐ Setup de uma arquitetura de microsserviços na Google Cloud](./DevOps-‐-Google-Kubernetes-Engine-(GKE)-%7C-Google-Container-Registry-(GCR)-‐-Setup-de-uma-arquitetura-de-microsserviços-na-Google-Cloud)
 - [DevOps ‐ Docker | Docker Swarm | AWS Application Load Balancer, EC2 e ECR ‐ Migração de um cluster Docker Swarm para a AWS](./DevOps-‐-Docker-%7C-Docker-Swarm-%7C-AWS-Application-Load-Balancer,-EC2-e-ECR-‐-Migração-de-um-cluster-Docker-Swarm-para-a-AWS)
