@@ -1,6 +1,7 @@
 # Portifólio de projetos cloud
 
 ## AZURE
+- [Azure ‐ Resource Group | VPN Azure | VPN Gateway | Virtual Network | Virtual Machine ‐ Implantação de uma VPN na Azure](./AZURE-‐-Resource-Group-%7C-VPN-Azure-%7C-VPN-Gateway-%7C-Virtual-Network-%7C-Virtual-Machine-‐-Implantação-de-uma-VPN-na-Azure)
 - [Azure - AKS | ACR | Virtual Machine | Cloud Shell ‐ Implantação de uma aplicação em um cluster AKS](./AZURE-‐-AKS-%7C-ACR-%7C-Virtual-Machine-%7C-Cloud-Shell-‐-Implantação-de-uma-aplicação-em-um-cluster-AKS)
 
 ## DevOps
