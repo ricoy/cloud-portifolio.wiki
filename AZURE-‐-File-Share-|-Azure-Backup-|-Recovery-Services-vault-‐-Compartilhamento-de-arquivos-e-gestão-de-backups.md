@@ -2,7 +2,12 @@
 
 Neste projeto, realizei a configuração do File Share para compartilhamento de arquivos entre duas VMs. Após isso, foi realizado o backup do File Share simulando a exclusão dos arquivos e na sequência a restauração realizando o acompanhamento da execução dos jobs pelo Recovery Service vaults.
 
+![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/21ceffa0-eae9-4554-8443-ab39762a6e87)
+
+
 ## Overview da solução
+- Desenho da solução  
+![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/33178771-c1b7-4034-9f89-cf9a2a2750a6)
 
 - Criação das VMs para teste de compartilhamento de dados do File Share  
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/e7beeefe-e53f-4e35-bf21-a4deea58b82e)
