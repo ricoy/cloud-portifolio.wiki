@@ -41,6 +41,6 @@ Neste projeto, realizei a configuração do File Share para compartilhamento de 
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/ca13a57a-9173-4866-b0a9-4efd4664f174)
 
 ## Principais aprendizados
-- Criação do File Share e configuração e restauração de Backups
+- Criação do File Share para compartilhamento de arquivos, configuração e restauração de Backups
 - Utilização do Recovery Services vault para acompanhamento dos jobs de criação e restauração de Backups do File Share
 - Configuração de compartilhamento de arquivos do File Share nas VMs
