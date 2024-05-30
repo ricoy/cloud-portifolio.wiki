@@ -1,6 +1,7 @@
 # Portifólio de projetos cloud
 
 ## AZURE
+- [Azure ‐ Azure DevOps Organization | Azure DevOps | Azure Pipelines ‐ Criação de um pipeline de CI CD para realização de deploy de um website serveless](./AZURE-%E2%80%90-Azure-DevOps-Organization-%7C-Azure-DevOps-%7C-Azure-Pipelines-%E2%80%90-Cria%C3%A7%C3%A3o-de-um-pipeline-de-CI-CD-para-realiza%C3%A7%C3%A3o-de-deploy-de-um-website-serveless)
 - [Azure ‐ Database for PostgreSQL ‐ Configuração de um Database](./AZURE-%E2%80%90-Database-for-PostgreSQL-%E2%80%90-Configura%C3%A7%C3%A3o-de-um-Database)
 - [Azure ‐ File Share | Azure Backup | Recovery Services vault - Compartilhamento de arquivos e gestão de backups](./AZURE-%E2%80%90-Azure-Files-%7C-Azure-Backup-%7C-Recovery-Services-vault-%E2%80%90-Compartilhamento-de-arquivos-e-gest%C3%A3o-de-backups)
 - [Azure ‐ Resource Group | VPN Gateway | Virtual Network | Virtual Machine ‐ Implantação de uma VPN na Azure](./AZURE-‐-Resource-Group-%7C-VPN-Gateway-%7C-Virtual-Network-%7C-Virtual-Machine-‐-Implantação-de-uma-VPN-na-Azure)
