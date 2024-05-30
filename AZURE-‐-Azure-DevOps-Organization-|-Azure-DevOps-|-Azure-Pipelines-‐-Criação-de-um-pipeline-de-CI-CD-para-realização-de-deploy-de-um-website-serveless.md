@@ -1,6 +1,6 @@
 ## Descrição do projeto
 
-Neste projeto realizei a configuração de um pipeline de CI/CD para o deploy de uma aplicação web serveless em três ambientes diferentes (teste, QA e Produção) utilizando os recursos do Azure Blob Storage, Azure DevOps Organization, Azure DevOps Repos e Azure Pipelines. 
+Neste projeto realizei a configuração de um pipeline de CI/CD para o deploy de uma aplicação web serveless em três ambientes diferentes (teste, QA e Produção) utilizando os recursos do Azure Blob Storage, Azure Artifacts, Azure DevOps Organization, Azure DevOps Repos e Azure Pipelines. 
 
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/0586f653-539e-42e0-b5c4-e792ff1740fc)
 
