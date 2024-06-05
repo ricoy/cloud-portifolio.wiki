@@ -1,5 +1,8 @@
 # Portifólio de projetos cloud
 
+## Google Cloud
+- Em andamento
+
 ## AZURE
 - [Azure - Azure App Service - Implantação de uma wiki em um ambiente serveless](./AZURE-%E2%80%90-Azure-App-Service-%E2%80%90-Implanta%C3%A7%C3%A3o-de-uma-wiki-em-um-ambiente-serveless)
 - [Azure ‐ Azure DevOps Organization | Azure DevOps | Azure Pipelines ‐ Criação de um pipeline de CI CD para realização de deploy de um website serveless](./AZURE-%E2%80%90-Azure-DevOps-Organization-%7C-Azure-DevOps-%7C-Azure-Pipelines-%E2%80%90-Cria%C3%A7%C3%A3o-de-um-pipeline-de-CI-CD-para-realiza%C3%A7%C3%A3o-de-deploy-de-um-website-serveless)
