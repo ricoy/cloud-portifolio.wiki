@@ -1,6 +1,7 @@
 # Portifólio de projetos cloud
 
 ## Google Cloud
+- [GCP e AWS - Google Cloud VPN | AWS Virtual Private Gateway | AWS Customer Gateway ‐ Configuração de uma rede privada multicloud](./GCP-e-AWS-‐--Google-Cloud-VPN-%7C-AWS-Virtual-Private-Gateway-%7C-AWS-Customer-Gateway-‐-Configuração-de-uma-rede-privada-multicloud)
 - [GCP ‐ IAM Service Accounts ‐ Automação de tarefas com o SDK](./GCP-%E2%80%90--IAM-Service-Accounts-%E2%80%90-Automa%C3%A7%C3%A3o-de-tarefas-com-o-SDK)
 
 ## AZURE
