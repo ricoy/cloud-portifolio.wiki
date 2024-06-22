@@ -1,13 +1,11 @@
 ## Descrição do projeto
-Neste projeto realizei a configuração de uma rede privada em uma arquitetura multicloud utilizando a Google Cloud e a AWS. 
+Neste projeto realizei um exercício prático de configuração de uma rede privada em uma arquitetura multicloud utilizando a Google Cloud e a AWS.
 
-Para isso, foram necessários provisionar os recursos na GCP: VM do Google Compute Engine, VPC, Subnet, Cloud VPN e Cloud Router: e AWS: EC2, VPC, Subnet, Virtual Private Gateway e Customer Gateway.
+O exercício incluiu o provisionamento dos recursos via Terraform na GCP: VM do Google Compute Engine, VPC, Subnet, Cloud VPN e Cloud Router e na AWS: EC2, VPC, Subnet, Virtual Private Gateway e Customer Gateway.
 
-O Google Cloud VPN foi criado para permitir a conexão da VM entre as duas redes de forma privada. Do lado da AWS o AWS Customer Gateway foi o responsável por ser o ponto de entrada da conexão VPN entre as duas redes. Já o AWS Virtual Private Gateway foi criado para permitir que a instância EC2 tivesse o acesso à VPN criada.
+Na Google Cloud o Cloud VPN foi criado para permitir a conexão da VM com a rede da AWS de forma privada. Do lado da AWS o AWS Customer Gateway foi o responsável por ser o ponto de entrada da conexão VPN entre as duas redes. Já o AWS Virtual Private Gateway foi criado para permitir que a instância EC2 tivesse o acesso à VPN criada.
 
-Os recursos foram criados através do Terraform e ao final do provisionamento foi realizado um teste de comunicação entre as instâncias do GCP e AWS para demonstrar o compartilhamento seguro da rede entre as duas clouds utilizando o ping via terminal da VM No IP privado da instância EC2 da AWS.  
-
-Também foi utilizado o serviço Google Conectivity Test para realizar o teste de forma visual na console.
+Após o provisionamento desses recursos, foi realizado um teste de comunicação entre as instâncias do GCP e AWS para demonstrar o compartilhamento seguro da rede entre as duas clouds utilizando o ping via terminal da VM No IP privado da instância EC2 da AWS e o serviço Google Conectivity Test.
 
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/dd8636f9-1207-4191-a9ce-a3e4d2ab3353)
 
