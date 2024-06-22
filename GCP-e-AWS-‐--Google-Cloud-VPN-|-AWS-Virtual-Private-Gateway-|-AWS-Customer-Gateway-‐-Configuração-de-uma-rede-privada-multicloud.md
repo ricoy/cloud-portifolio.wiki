@@ -1,7 +1,7 @@
 ## Descrição do projeto
 Neste projeto realizei um exercício prático de configuração de uma rede privada em uma arquitetura multicloud utilizando a Google Cloud e a AWS.
 
-O exercício incluiu o provisionamento dos recursos via Terraform na GCP: VM do Google Compute Engine, VPC, Subnet, Cloud VPN e Cloud Router e na AWS: EC2, VPC, Subnet, Virtual Private Gateway e Customer Gateway.
+O exercício incluiu o provisionamento dos recursos dessa arquitetura via Terraform na GCP: VM do Google Compute Engine, VPC, Subnet, Cloud VPN e Cloud Router e na AWS: EC2, VPC, Subnet, Virtual Private Gateway e Customer Gateway.
 
 Na Google Cloud o Cloud VPN foi criado para permitir a conexão da VM com a rede da AWS de forma privada. Do lado da AWS o AWS Customer Gateway foi o responsável por ser o ponto de entrada da conexão VPN entre as duas redes. Já o AWS Virtual Private Gateway foi criado para permitir que a instância EC2 tivesse o acesso à VPN criada.
 
