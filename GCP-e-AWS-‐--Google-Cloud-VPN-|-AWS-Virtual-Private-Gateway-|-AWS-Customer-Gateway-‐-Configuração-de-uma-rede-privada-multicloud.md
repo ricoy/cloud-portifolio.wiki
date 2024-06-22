@@ -5,7 +5,7 @@ O exercício incluiu o provisionamento dos recursos dessa arquitetura via Terraf
 
 Na Google Cloud o Cloud VPN foi criado para permitir a conexão da VM com a rede da AWS de forma privada. Do lado da AWS o AWS Customer Gateway foi o responsável por ser o ponto de entrada da conexão VPN entre as duas redes. Já o AWS Virtual Private Gateway foi criado para permitir que a instância EC2 tivesse o acesso à VPN criada.
 
-Após o provisionamento desses recursos, foi realizado um teste de comunicação entre as instâncias do GCP e AWS para demonstrar o compartilhamento seguro da rede entre as duas clouds utilizando o ping via terminal da VM No IP privado da instância EC2 da AWS e o serviço Google Conectivity Test.
+Após o provisionamento desses recursos, foi realizado um teste de comunicação entre as instâncias do GCP e AWS para demonstrar o compartilhamento seguro da rede entre as duas clouds utilizando o comando ping via terminal da VM do GCP no endereço IP privado da instância EC2 da AWS. O mesmo teste também foi realizado utilizando o serviço Google Conectivity Test via console da GCP.
 
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/dd8636f9-1207-4191-a9ce-a3e4d2ab3353)
 
