@@ -1,7 +1,7 @@
 # Portifólio de projetos cloud
 
 ## Google Cloud
-- [Gcloud ‐ IAM Service Accounts ‐ Automação de tarefas com o SDK](./GCLOUD-%E2%80%90--IAM-Service-Accounts-%E2%80%90-Automa%C3%A7%C3%A3o-de-tarefas-com-o-SDK)
+- [GCP ‐ IAM Service Accounts ‐ Automação de tarefas com o SDK](./GCLOUD-%E2%80%90--IAM-Service-Accounts-%E2%80%90-Automa%C3%A7%C3%A3o-de-tarefas-com-o-SDK)
 
 ## AZURE
 - [Azure - Azure App Service - Implantação de uma wiki em um ambiente serveless](./AZURE-%E2%80%90-Azure-App-Service-%E2%80%90-Implanta%C3%A7%C3%A3o-de-uma-wiki-em-um-ambiente-serveless)
