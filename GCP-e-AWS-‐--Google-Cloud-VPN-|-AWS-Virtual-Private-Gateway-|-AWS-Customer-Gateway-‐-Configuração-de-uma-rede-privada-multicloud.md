@@ -1,7 +1,7 @@
 ## Descrição do projeto
 Neste projeto realizei a configuração de uma rede privada em uma arquitetura multicloud utilizando a Google Cloud e a AWS. 
 
-Para isso, foram necessários provisionar os recuros na GCP: VM do Google Compute Engine, VPC, Subnet, Cloud VPN e Cloud Router: e AWS: EC2, VPC, Subnet, Virtual Private Gateway e Customer Gateway.
+Para isso, foram necessários provisionar os recursos na GCP: VM do Google Compute Engine, VPC, Subnet, Cloud VPN e Cloud Router: e AWS: EC2, VPC, Subnet, Virtual Private Gateway e Customer Gateway.
 
 O Google Cloud VPN foi criado para permitir a conexão da VM entre as duas redes de forma privada. Do lado da AWS o AWS Customer Gateway foi o responsável por ser o ponto de entrada da conexão VPN entre as duas redes. Já o AWS Virtual Private Gateway foi criado para permitir que a instância EC2 tivesse o acesso à VPN criada.
 
