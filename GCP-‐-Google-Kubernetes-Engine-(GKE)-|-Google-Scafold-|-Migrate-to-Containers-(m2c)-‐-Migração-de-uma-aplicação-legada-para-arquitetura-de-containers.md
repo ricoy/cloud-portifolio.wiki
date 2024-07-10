@@ -1,12 +1,12 @@
 ## Descrição do projeto
 
-Neste projeto, realizei a migração de uma aplicação web configurada em um servidor Apache instalado em VM, representando um cenário comum de aplicações legadas em ambientes On Premise, através do modelo Lift and Shift, que é uma forma de migrar uma aplicação para Cloud com poucas modificações.
+Neste projeto, realizei a migração de uma aplicação web configurada em um servidor Apache instalado em uma VM, representando um cenário comum de aplicações legadas em ambientes On Premise, através do modelo Lift and Shift, que é uma forma de migrar uma aplicação para Cloud com poucas modificações.
 
 Para essa migração, foi criado uma VM secundária para instalar as ferramentas e orquestrar o processo de migração.  
 
 Das ferramentas utilizadas o maior destaque vai para o Migrate to Containers (m2c) utilizado para realizar a cópia do sistema de arquivos e converter a aplicação instalada na VM para container e o Google Skafold, utilizado para facilitar as tarefas de build e publicação da aplicação dentro do cluster do GKE.
 
-Ao final desta prática, a aplicação que incialmente estava instalada em uma VM foi completamente migrada para container e instalada em um cluster do GKE representando um cenário real de um processo de modernização de uma arquitetura legada.
+Ao final desta prática, a aplicação que inicialmente estava instalada em uma VM foi completamente migrada para container e instalada em um cluster do GKE representando um cenário real de um processo de modernização de uma arquitetura legada.
 
 ![image](https://github.com/ricoy/cloud-portifolio/assets/1377278/ae285681-d2d8-4956-9623-46b72f268549)
 
