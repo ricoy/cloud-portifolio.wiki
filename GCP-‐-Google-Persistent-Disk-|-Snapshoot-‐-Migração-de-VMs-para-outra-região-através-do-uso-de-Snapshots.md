@@ -2,6 +2,8 @@
 
 Neste projeto, realizei um exercício prático em que foram criadas duas VMs na região us-west1-b, uma com uma aplicação Web e outra com um servidor de banco de dados. Após isso, criei o snapshot delas e na sequência criei novos Persistent Disks a partir desses snapshots na região australia-southeast1-a. Por fim, criei as VMs nessa região e reestabeleci a aplicação no novo ambiente.
 
+![image](https://github.com/user-attachments/assets/618b5a7f-f1ac-4ae3-8a82-26d3e8b1dbc7)
+
 ## Overview da solução  
 
 - Desenho da Solução  
