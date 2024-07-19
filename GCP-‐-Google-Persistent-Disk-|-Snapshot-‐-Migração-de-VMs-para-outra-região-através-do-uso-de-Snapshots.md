@@ -42,3 +42,6 @@ Neste projeto, realizei um exercício prático em que foram criadas duas VMs na 
 - Criação de Snapshots de VMs
 - Criação de Persistent Disks a partir de um Snapshot
 - Criação de VMs através de linha de comando
+
+## Código utilizado na prática
+- [gc-mod-05](https://github.com/ricoy/cloud-portifolio/tree/main/gc-mod-05)
