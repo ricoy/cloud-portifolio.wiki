@@ -1,7 +1,7 @@
 # Portifólio de projetos cloud
 
 ## Google Cloud
-- [GCP ‐ Google Persistent Disk | Snapshoot ‐ Migração de VMs para outra região através do uso de Snapshots](./GCP-%E2%80%90-Google-Persistent-Disk-%7C-Snapshoot-%E2%80%90-Migra%C3%A7%C3%A3o-de-VMs-para-outra-regi%C3%A3o-atrav%C3%A9s-do-uso-de-Snapshots)
+- [GCP ‐ Google Persistent Disk | Snapshot ‐ Migração de VMs para outra região através do uso de Snapshots](./GCP-%E2%80%90-Google-Persistent-Disk-%7C-Snapshoot-%E2%80%90-Migra%C3%A7%C3%A3o-de-VMs-para-outra-regi%C3%A3o-atrav%C3%A9s-do-uso-de-Snapshots)
 - [GCP ‐ Google Kubernetes Engine (GKE) | Google Scafold | Migrate to Containers (m2c) ‐ Migração de uma aplicação legada para arquitetura de containers](./GCP-%E2%80%90-Google-Kubernetes-Engine-(GKE)-%7C-Google-Scafold-%7C-Migrate-to-Containers-(m2c)-%E2%80%90-Migra%C3%A7%C3%A3o-de-uma-aplica%C3%A7%C3%A3o-legada-para-arquitetura-de-containers)
 - [GCP e AWS - Google Cloud VPN | AWS Virtual Private Gateway | AWS Customer Gateway ‐ Configuração de uma rede privada multicloud](./GCP-e-AWS-‐--Google-Cloud-VPN-%7C-AWS-Virtual-Private-Gateway-%7C-AWS-Customer-Gateway-‐-Configuração-de-uma-rede-privada-multicloud)
 - [GCP ‐ IAM Service Accounts ‐ Automação de tarefas com o SDK](./GCP-%E2%80%90--IAM-Service-Accounts-%E2%80%90-Automa%C3%A7%C3%A3o-de-tarefas-com-o-SDK)
