@@ -1,6 +1,5 @@
 ## Descrição do projeto
-Neste projeto realizei a implantação de uma aplicação serveless baseada em container utilizando o Google Cloud Run e o Artifact Registry nas regiões us-central1 e europe-north1. Após isso, utilizei o Cloud Shell para configurar um Load Balance para configurar a aplicação em alta disponibilidade distribuindo a carga entre duas regiões diferentes baseado na proximidade do usuário. Para testar o funcionamento do Load Balance, foi utilizado uma extensão de VPN no navegador para permitir alterar a origem de acesso e confirmar a região a distribuição de carga do Load Balance por região mais próxima.
-
+Neste projeto realizei a implantação de uma aplicação serveless baseada em container utilizando o Google Cloud Run e o Artifact Registry nas regiões us-central1 e europe-north1. Após isso, utilizei o Cloud Shell para configurar um Load Balance e tornar a aplicação altamente disponível e com carga distribuída entre duas regiões diferentes baseado na proximidade do usuário. Para testar o funcionamento do Load Balance, foi utilizado uma extensão de VPN no navegador para permitir alterar a origem de acesso e confirmar a região a distribuição de carga do Load Balance por região mais próxima.
 ![image](https://github.com/user-attachments/assets/6181c7bb-be9d-4e65-9d17-3b07b41c9a55)
 
 ## Overview da solução
