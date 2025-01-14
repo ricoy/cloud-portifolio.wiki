@@ -21,6 +21,7 @@
 - [DevOps ‐ Git | GitHub: PoC de criação e gestão de repositórios local e remoto](./DevOps-‐-Git-%7C-GitHub:-PoC-de-criação-e-gestão-de-repositórios-local-e-remoto)
 
 ## AWS
+- [AWS ‐ Implantação de uma API Serveless com API Gateway, Lambda Function, S3 e DynamoDB](./AWS-%E2%80%90-Implanta%C3%A7%C3%A3o-de-uma-API-Serveless-com-API-Gateway,-Lambda-Function,-S3-e-DynamoDB)
 - [AWS ‐ Implantação de um sistema e‐commerce utilizando o Terraform e Ansible](./AWS-‐-Implantação-de-um-sistema-e‐commerce-utilizando-o-Terraform-e-Ansible)
 - [AWS - Estimativa de custos dos recursos utilizados em projetos](./AWS-‐-Estimativa-de-custos-dos-recursos-utilizados-em-projetos)
 - [AWS - System Manager | Terraform | SNS ‐ Implantação de ambiente e instalação de agente de segurança em múltiplas instâncias de forma automatizada](./AWS-‐-System-Manager-%7C-Terraform-%7C-SNS-‐-Implantação-de-ambiente-e-instalação-de-agente-de-segurança-em-múltiplas-instâncias-de-forma-automatizada)
